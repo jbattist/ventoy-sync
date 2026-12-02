@@ -39,6 +39,7 @@ Automated ISO updater for [Ventoy](https://www.ventoy.net/) USB drives. Checks u
 | Fedora Workstation | regex | Named groups `{major}`, `{build}` |
 | Debian Live (GNOME) | regex | |
 | NixOS (Minimal) | regex | |
+| Qubes OS | regex | Stable release from the official downloads page; verify upstream PGP signature before installation |
 | Tails | regex | |
 | Kali Linux (Live) | regex | |
 | KDE Neon (User Edition) | regex | |

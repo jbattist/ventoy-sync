@@ -165,6 +165,14 @@ isos:
     regex: channels\.nixos\.org/nixos-([\d.]+)/latest-nixos-graphical-x86_64-linux\.iso
     download_url_template: https://channels.nixos.org/nixos-{version}/latest-nixos-graphical-x86_64-linux.iso
     filename_template: nixos-graphical-{version}-x86_64-linux.iso
+  qubes_os:
+    name: Qubes OS
+    rename: true
+    method: regex
+    url: https://www.qubes-os.org/downloads/
+    regex: 'Qubes-R(?P<version>\d+\.\d+\.\d+)-x86_64\.iso'
+    download_url_template: https://mirrors.edge.kernel.org/qubes/iso/Qubes-R{version}-x86_64.iso
+    filename_template: Qubes-R{version}-x86_64.iso
   tails:
     name: Tails
     rename: true
