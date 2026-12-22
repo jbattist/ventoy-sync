@@ -253,6 +253,11 @@ isos:
     download_url_template: https://iso.pop-os.org/{major}/amd64/generic/{version}/pop-os_{major}_amd64_generic_{version}.iso
     filename_template: pop-os_{major}_amd64_generic_{version}.iso
     user_agent: Mozilla/5.0 (X11; Linux x86_64)
+  bazzite:
+    name: Bazzite
+    rename: true
+    method: headers
+    download_url: https://download.bazzite.gg/bazzite-stable-live-amd64.iso
   pond:
     name: Pond
     rename: true
